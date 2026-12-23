@@ -1,8 +1,6 @@
-# Sound Bench
+# CalculusMusic
 
-Write pitch lines as math, notes, code or by drawing. Hear them at once, record takes, and send WAV and MIDI files to Logic or Ableton.
-
-x is time in beats. y is pitch in octaves from C3, so `1/12` is one piano key and `f = 130.81 · 2^y` Hz.
+# Math is lowkey useful after school. Every instrument in a loop (bass, kick, synth, guitar, voice) is a line of pitch moving through time, and this tool lets you model those lines and bend them with calculus, code, or by drawing. It's not a DAW. I use it to build the lines I play in live techno, acid, house, trance, hardtech and jumpstyle sets, then send them to Logic or Ableton. Write pitch lines as math, notes, code or by drawing. Hear them at once, record takes, and send WAV and MIDI files to Logic or Ableton.x is time in beats. y is pitch in octaves from C3, so `1/12` is one piano key and `f = 130.81 · 2^y` Hz.
 
 ## Run
 
